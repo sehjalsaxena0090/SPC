@@ -1,0 +1,4 @@
+Age = 18
+CGPA = 8.5
+Grade = A
+Year = 2026

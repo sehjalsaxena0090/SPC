@@ -1,0 +1,1 @@
+Enter array size: Enter array elements: Duplicate elements: 1 2 3 

@@ -1,0 +1,2 @@
+Enter a positive integer: Number of digits = 5
+Reverse = 54321

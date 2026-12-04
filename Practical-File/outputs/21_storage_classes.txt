@@ -1,0 +1,5 @@
+Auto variable = 10
+Static count = 1
+Static count = 2
+1 2 3 
+Extern variable = 50

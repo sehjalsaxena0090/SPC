@@ -1,0 +1,4 @@
+Enter 6 elements of a 2x3 matrix: Transpose:
+1 4 
+2 5 
+3 6 

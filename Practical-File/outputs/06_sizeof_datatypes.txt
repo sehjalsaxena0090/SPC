@@ -1,0 +1,6 @@
+Size of int = 4 bytes
+Size of short int = 2 bytes
+Size of long int = 8 bytes
+Size of unsigned int = 4 bytes
+Size of float = 4 bytes
+a + b = 13

@@ -1,0 +1,6 @@
+Enter employee ID and name: Enter basic salary, allowance and bonus: Enter employee ID and name: Enter basic salary, allowance and bonus: Enter employee ID and name: Enter basic salary, allowance and bonus: Enter employee ID and name: Enter basic salary, allowance and bonus: Enter employee ID and name: Enter basic salary, allowance and bonus: Employee details:
+101 Asha Total salary = 37000.00
+102 Bela Total salary = 33500.00
+103 Chirag Total salary = 44000.00
+104 Dev Total salary = 29000.00
+105 Esha Total salary = 53000.00

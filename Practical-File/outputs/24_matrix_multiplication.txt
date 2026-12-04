@@ -1,0 +1,3 @@
+Enter first 2x2 matrix: Enter second 2x2 matrix: Product matrix:
+19 22 
+43 50 

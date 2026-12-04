@@ -1,0 +1,1 @@
+Enter first distance (feet and inches): Enter second distance (feet and inches): Sum = 9 feet 5 inches

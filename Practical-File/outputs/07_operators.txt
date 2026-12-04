@@ -1,0 +1,13 @@
+Addition = 13
+Subtraction = 7
+Multiplication = 30
+Division = 3
+Remainder = 1
+a > b = 1
+Logical AND = 1
+After assignment = 7
+After increment = 8
+After decrement = 7
+Bitwise AND = 2
+Bitwise OR = 11
+Bitwise XOR = 9

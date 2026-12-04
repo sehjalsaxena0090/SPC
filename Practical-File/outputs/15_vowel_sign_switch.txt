@@ -1,0 +1,2 @@
+Enter an alphabet: Vowel
+Enter a number: Negative

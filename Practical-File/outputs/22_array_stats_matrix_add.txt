@@ -1,0 +1,6 @@
+Total = 425
+Average = 85.00
+Highest = 95, Lowest = 75
+Sum matrix:
+6 8 
+10 12 

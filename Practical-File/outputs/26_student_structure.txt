@@ -1,0 +1,4 @@
+Enter roll number, name and marks: Enter roll number, name and marks: Enter roll number, name and marks: Student details:
+1 Aman 88.50
+2 Riya 92.00
+3 Karan 79.25
